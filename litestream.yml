@@ -1,0 +1,9 @@
+dbs:
+  - path: /app/data/evermore.sqlite
+    replicas:
+      - type: s3
+        bucket: evermore-backups
+        endpoint: https://<account-id>.r2.cloudflarestorage.com
+        access-key-id: ${R2_ACCESS_KEY_ID}
+        secret-access-key: ${R2_SECRET_ACCESS_KEY}
+        path: backups/evermore.sqlite
